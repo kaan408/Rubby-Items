@@ -6,7 +6,9 @@
 
 Minecraft Java **26.4** · Fabric Loader **0.20.1+** · **GG Kaan**
 
-[**↓ Rubby-İtems v1.2 indir (.jar)**](https://github.com/kaan408/Rubby-Items/releases/download/v1.2.0/rubby-items-1.2.0+26.4.jar) · [Sürüm notları](https://github.com/kaan408/Rubby-Items/releases/latest)
+[**↓ Rubby-İtems 1.2 BETA indir (.jar)**](https://github.com/kaan408/Rubby-Items/releases/download/v1.2.0/rubby-items-1.2.0+26.4.jar) · [Sürüm notları](https://github.com/kaan408/Rubby-Items/releases)
+
+**Ana sürüm 1.5 · 10 Aralık 2026 Perşembe**
 
 </div>
 
@@ -32,4 +34,5 @@ Minecraft Java **26.4** · Fabric Loader **0.20.1+** · **GG Kaan**
 Dinamik ışık için ayrıca 26.4 uyumlu [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights/version/eqaJwZxq) ve [Fabric API](https://modrinth.com/mod/fabric-api) kur.
 
 **© 2026 GG Kaan** · [Kullanım koşulları](https://github.com/kaan408/Rubby-Items/releases/tag/v1.0.0#kullanım-koşulları)
+
 
