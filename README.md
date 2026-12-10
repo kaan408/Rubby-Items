@@ -1,32 +1,27 @@
-<div align="center">
-
 # Rubby-İtems
 
-**Break blocks, find surprise loot, and expand your inventory.**
+Break blocks for surprise loot, enchant books, and expand your storage in Minecraft Java.
 
-Minecraft Java **26.4** · Fabric Loader **0.20.1+**
+**Latest release · 2.2.4 Hotfix**  
+**Minecraft Java 26.4 · Fabric Loader 0.20.1+ · Java 25**
 
-[**Download 1.2 BETA (.jar)**](https://github.com/kaan408/Rubby-Items/releases/download/v1.2.0/rubby-items-1.2.0+26.4.jar) · [Release notes](https://github.com/kaan408/Rubby-Items/releases)
-
-**Full release · Thursday, December 10, 2026**
-
-</div>
-
-## What's in the beta?
-
-| Feature | How it works |
-| --- | --- |
-| Random block loot | Each broken block rolls a new item. Swords and armor can drop with different enchantments. Beds and shulker boxes keep their normal drops. |
-| Pirate treasure | Open a chest for a 5% chance at enchanted diamond armor and a sword. |
-| Balance and time | See your balance, the Minecraft clock, and whether it is day or night. |
-| Enchanting Workshop | Add up to three enchantments to a blank enchanted book. |
-| Recycling and inventory | Recycle items for 4–20 coins each in the beta. Buy an extra page for 250 coins and expand to as many as ten pages. |
-| Inventory tools | Use Mouse Tweaks gestures, a Pocket Recycler, a Page Key, and a Portable Workbench. |
+[Download Rubby-İtems 2.2.4 (.jar)](https://github.com/kaan408/Rubby-Items/releases/download/v2.2.4/Rubby-Items-2.2.4-Minecraft-26.4.jar) · [Release notes](https://github.com/kaan408/Rubby-Items/releases/tag/v2.2.4)
 
 ## Installation
 
-1. Install Minecraft Java **26.4** and Fabric Loader **0.20.1 or newer**. [Fabric Installer](https://fabricmc.net/use/installer/)
-2. Put the downloaded JAR in your Fabric profile's **mods** folder. Remove older copies of Rubby-İtems and any separate Mouse Tweaks JAR from that profile.
-3. Launch the Fabric profile. For optional dynamic lighting in the beta, install [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights/version/eqaJwZxq) and [Fabric API](https://modrinth.com/mod/fabric-api), both for 26.4.
+1. Create a Minecraft Java **26.4 Fabric** profile using the [Fabric Installer](https://fabricmc.net/use/installer/), [Modrinth App](https://modrinth.com/app), or [CurseForge App](https://www.curseforge.com/download/app).
+2. Put the downloaded JAR in the Fabric profile's mods folder. Remove older Rubby-İtems copies and any separate Mouse Tweaks JAR.
+3. For multiplayer, install the same Rubby-İtems version on the server and every player's client.
 
-**Owner** GG GAMES · **Contributor** GG Kaan · [Terms of use](https://github.com/kaan408/Rubby-Items/releases/tag/v1.0.0)
+Rubby-İtems bundles the Fabric API modules it needs. If another mod requires the full Fabric API, download its **26.4** build from [Modrinth](https://modrinth.com/mod/fabric-api) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fabric-api).
+
+## Features
+
+- Random block drops and enchanted gear. Beds and shulker boxes keep their normal drops.
+- A pirate treasure event that can award enchanted diamond equipment.
+- The Rubby control panel, expandable storage, recycling, daily challenges, and balance history.
+- An Enchanting Workshop with three layout sizes and up to three enchantments per book.
+- Ground-item countdowns, configurable loot expiry, and a radar that tracks nearby drops.
+- Built-in dynamic lighting and Mouse Tweaks.
+
+**Owner** GG GAMES · **Contributor** GG Kaan · **Mouse Tweaks** YaLTeR · [Terms of use](https://github.com/kaan408/Rubby-Items/releases/tag/v1.0.0)
